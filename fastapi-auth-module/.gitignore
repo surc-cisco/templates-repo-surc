@@ -1,0 +1,25 @@
+# Secrets - DO NOT COMMIT
+.jwt_secret
+.encryption_key
+
+# Database
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
